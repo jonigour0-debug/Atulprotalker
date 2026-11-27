@@ -100,10 +100,10 @@ The project architecture is designed around:
 🚀 Project Demo
 
 🌐 Live Website:
-"Launch AtulProTalker AI" (https://jonigour0-debug.github.io/the-future-app/)
+"Launch AtulProTalker AI" (  https://github.com/jonigour0-debug/Atulprotalker.git)
 
 📂 GitHub Repository:
-"View Source Code" (https://github.com/jonigour0-debug/the-future-app)
+"View Source Code" (https://github.com/jonigour0-debug/Atulprotalker.git)
 
 ---
 
